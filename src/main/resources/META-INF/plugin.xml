@@ -13,8 +13,12 @@
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description><![CDATA[
-        Enter short description for your plugin here.<br>
-        <em>most HTML tags may be used</em>
+        Detects duplicate group names in <code>/etc/group</code> files.<br><br>
+        <b>Features:</b>
+        <ul>
+            <li>Local inspection that highlights duplicate group names in <code>/etc/group</code> files with warnings</li>
+            <li>MCP tool (<code>inspect_etc_group_unique_names</code>) that exposes the same duplicate-detection logic for AI assistants and external tooling</li>
+        </ul>
         ]]></description>
 
     <!-- Product and plugin compatibility requirements.
