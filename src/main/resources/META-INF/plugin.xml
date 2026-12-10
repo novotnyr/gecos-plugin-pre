@@ -20,6 +20,7 @@
     <!-- Product and plugin compatibility requirements.
          Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
     <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.mcpServer</depends>
 
 
     <!-- Extensions defined by the plugin.
@@ -35,6 +36,7 @@
                 enabledByDefault="true"
                 level="WARNING"
                 implementationClass="com.github.novotnyr.gecosplugin.inspections.EtcGroupUniqueNameInspection"/>
+        <mcpServer.mcpToolset implementation="com.github.novotnyr.gecosplugin.mcp.GecosInspectionToolset"/>
     </extensions>
 
 </idea-plugin>
